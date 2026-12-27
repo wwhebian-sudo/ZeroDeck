@@ -1,0 +1,21 @@
+{
+  "name": "zerodeck",
+  "displayName": "ZeroDeck",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "description": "Original 320x170 tactical pocket multi-tool for M5Stack CardputerZero with 4 switchable themes, pulse radar dashboard, 7-seg chrono, passive WiFi/BLE radar, read-only signal analyzer, file vault, HW diagnostics, macro linter, toolbox and settings.",
+  "entry": "/usr/share/APPLaunch/applications/zerodeck.desktop",
+  "icon": "assets/zerodeck_icon.png",
+  "license": "MIT",
+  "store": {
+    "id": "zerodeck",
+    "category": "Utility",
+    "summary": "Original 320x170 tactical multi-tool HUD for CardputerZero (native fb0 + evdev).",
+    "screenshots": [
+      "screenshots/01_dashboard.png",
+      "screenshots/02_launcher.png",
+      "screenshots/03_chrono.png",
+      "screenshots/04_net_radar.png"
+    ]
+  }
+}
