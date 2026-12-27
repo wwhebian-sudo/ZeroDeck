@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.log
+zerodeck_config.json
+dist/
+build/
+.DS_Store
+Thumbs.db
+screenshots/arm64_dashboard.png
