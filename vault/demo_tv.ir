@@ -1,0 +1,8 @@
+Filetype: IR signals file
+Version: 1
+# Sample read-only IR definition for SignalLab
+name: Power
+type: parsed
+Protocol: NEC
+address: 04 00 00 00
+command: 08 00 00 00
