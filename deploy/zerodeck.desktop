@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=ZeroDeck
+Comment=Original 320x170 Tactical Multi-Tool for CardputerZero
+Exec=python3 __HOME__/ZeroDeck/main.py --fullscreen
+Path=__HOME__/ZeroDeck
+Terminal=false
+Categories=Utility;System;
