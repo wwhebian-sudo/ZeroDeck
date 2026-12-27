@@ -1,0 +1,15 @@
+[Unit]
+Description=ZeroDeck 320x170 Multi-Tool HUD for CardputerZero
+After=graphical.target network.target
+
+[Service]
+Type=simple
+User=pi
+Environment=DISPLAY=:0
+WorkingDirectory=/home/pi/ZeroDeck
+ExecStart=/usr/bin/python3 /home/pi/ZeroDeck/main.py --fullscreen
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=graphical.target
