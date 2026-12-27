@@ -1,0 +1,6 @@
+Filetype: Flipper SubGhz RAW File
+Version: 1
+Frequency: 433920000
+Preset: FuriHalSubGhzPresetOok650Async
+Protocol: RAW
+RAW_Data: 420 -420 840 -420 420 -840 420 -420 1260 -420 420 -420 840 -840 420 -420 420 -1260
