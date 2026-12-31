@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# ZeroDeck
+
+Original 320×170 tactical pocket multi-tool for **M5Stack CardputerZero** running natively on `/dev/fb0` + `tca8418c` evdev.
+
+- **Hardware / Platform**: M5Stack CardputerZero (ARM64 Linux, 320×170)
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # ZeroDeck — CardputerZero 原创 320×170 口袋多功能工具箱
 
 > 面向 **M5Stack CardputerZero**（Raspberry Pi CM0 / Linux / 320×170 LCD / 46键）的全新原创设计。
